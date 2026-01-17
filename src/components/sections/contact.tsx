@@ -1,6 +1,6 @@
 "use client";
 
-import { useFormState } from "react-dom";
+import { useActionState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -36,7 +36,6 @@ import { cn } from "@/lib/utils";
 import { packages } from "@/lib/data";
 import { submitInquiry, InquiryState } from "@/lib/actions";
 import { useToast } from "@/hooks/use-toast";
-import { useEffect } from "react";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -56,7 +55,7 @@ const formSchema = z.object({
 export default function Contact() {
   const { toast } = useToast();
   const initialState: InquiryState = { message: null, errors: {} };
-  const [state, dispatch] = useFormState(submitInquiry, initialState);
+  const [state, dispatch] = useActionState(submitInquiry, initialState);
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),

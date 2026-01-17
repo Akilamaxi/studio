@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Waves } from "lucide-react";
@@ -20,6 +19,35 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (href.startsWith('#')) {
+      e.preventDefault();
+      const targetId = href.substring(1);
+      
+      if (targetId === 'home') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        const targetElement = document.getElementById(targetId);
+        if (targetElement) {
+          const headerElement = document.querySelector('header');
+          const headerHeight = headerElement ? headerElement.offsetHeight : 80;
+          const elementPosition = targetElement.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.scrollY - headerHeight;
+        
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      }
+      
+      if (history.pushState) {
+          history.pushState(null, '', href);
+      }
+    }
+    setIsMobileMenuOpen(false);
+  };
+
   return (
     <header
       className={cn(
@@ -34,28 +62,29 @@ export default function Header() {
             isScrolled ? "h-16" : "h-20"
           )}
         >
-          <Link href="#home" className="flex items-center space-x-2">
+          <a href="#home" onClick={(e) => handleLinkClick(e, '#home')} className="flex items-center space-x-2 cursor-pointer">
             <Waves className="h-7 w-7 text-primary" />
             <span className="text-xl font-bold font-headline text-primary">
               VoyageWave
             </span>
-          </Link>
+          </a>
 
           <nav className="hidden md:flex items-center space-x-6">
             {navLinks.map((link) => (
-              <Link
+              <a
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors"
+                onClick={(e) => handleLinkClick(e, link.href)}
+                className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors cursor-pointer"
               >
                 {link.label}
-              </Link>
+              </a>
             ))}
           </nav>
           
           <div className="hidden md:block">
             <Button asChild>
-                <Link href="#contact">Get a Quote</Link>
+                <a href="#contact" onClick={(e) => handleLinkClick(e, '#contact')}>Get a Quote</a>
             </Button>
           </div>
 
@@ -68,26 +97,26 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent side="right" className="w-full max-w-xs">
               <div className="flex flex-col h-full p-4">
-                <Link href="#home" className="flex items-center space-x-2 mb-8" onClick={() => setIsMobileMenuOpen(false)}>
+                <a href="#home" onClick={(e) => handleLinkClick(e, '#home')} className="flex items-center space-x-2 mb-8 cursor-pointer">
                   <Waves className="h-7 w-7 text-primary" />
                   <span className="text-xl font-bold font-headline text-primary">
                     VoyageWave
                   </span>
-                </Link>
+                </a>
                 <nav className="flex flex-col space-y-4">
                   {navLinks.map((link) => (
-                    <Link
+                    <a
                       key={link.href}
                       href={link.href}
-                      className="text-lg font-medium text-foreground hover:text-primary transition-colors"
-                      onClick={() => setIsMobileMenuOpen(false)}
+                      className="text-lg font-medium text-foreground hover:text-primary transition-colors cursor-pointer"
+                      onClick={(e) => handleLinkClick(e, link.href)}
                     >
                       {link.label}
-                    </Link>
+                    </a>
                   ))}
                 </nav>
                  <Button asChild className="mt-auto">
-                    <Link href="#contact" onClick={() => setIsMobileMenuOpen(false)}>Get a Quote</Link>
+                    <a href="#contact" onClick={(e) => handleLinkClick(e, '#contact')}>Get a Quote</a>
                 </Button>
               </div>
             </SheetContent>

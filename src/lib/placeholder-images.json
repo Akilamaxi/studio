@@ -1,3 +1,112 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A stunning, wide-angle shot of a tropical beach at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1535262412227-85541e910204?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0cm9waWNhbCUyMGJlYWNofGVufDB8fHx8MTc2ODY0ODQ4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tropical beach"
+    },
+    {
+      "id": "package-maldives",
+      "description": "An overwater bungalow in the Maldives with clear turquoise water.",
+      "imageUrl": "https://images.unsplash.com/photo-1619667972403-d8dfbd781e30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxNYWxkaXZlcyUyMGJ1bmdhbG93fGVufDB8fHx8MTc2ODY0OTEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Maldives bungalow"
+    },
+    {
+      "id": "package-srilanka",
+      "description": "A train moving through lush green tea plantations in Sri Lanka.",
+      "imageUrl": "https://images.unsplash.com/photo-1574611122955-5baa61496637?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxTcmklMjBMYW5rYSUyMHRyYWlufGVufDB8fHx8MTc2ODY0OTEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Sri Lanka train"
+    },
+    {
+      "id": "package-paris",
+      "description": "The Eiffel Tower in Paris at night with sparkling lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1431274172761-fca41d930114?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxFaWZmZWwlMjBUb3dlcnxlbnwwfHx8fDE3Njg1NTgzMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Eiffel Tower"
+    },
+    {
+      "id": "package-kyoto",
+      "description": "The Fushimi Inari Shrine in Kyoto with its famous red torii gates.",
+      "imageUrl": "https://images.unsplash.com/photo-1713049721396-2146c643b309?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxLeW90byUyMHNocmluZXxlbnwwfHx8fDE3Njg2NDkxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Kyoto shrine"
+    },
+    {
+      "id": "package-santorini",
+      "description": "Iconic blue-domed churches overlooking the sea in Santorini, Greece.",
+      "imageUrl": "https://images.unsplash.com/photo-1719607526486-96f27a995fcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxTYW50b3JpbmklMjB2aWV3fGVufDB8fHx8MTc2ODY0OTEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Santorini view"
+    },
+    {
+      "id": "package-serengeti",
+      "description": "A herd of elephants on the plains of the Serengeti during sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1654443201257-7fb84dbb9d8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8U2VyZW5nZXRpJTIwZWxlcGhhbnRzfGVufDB8fHx8MTc2ODY0OTEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Serengeti elephants"
+    },
+    {
+      "id": "dest-bali",
+      "description": "Rice terraces in Bali, Indonesia.",
+      "imageUrl": "https://images.unsplash.com/photo-1554689021-c9e70753d301?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxCYWxpJTIwcmljZSUyMHRlcnJhY2VzfGVufDB8fHx8MTc2ODY0OTEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Bali rice terraces"
+    },
+    {
+      "id": "dest-rome",
+      "description": "The Colosseum in Rome, Italy.",
+      "imageUrl": "https://images.unsplash.com/photo-1667328065719-77ee4f71ac0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Um9tZSUyMENvbG9zc2V1bXxlbnwwfHx8fDE3Njg1NTgzMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Rome Colosseum"
+    },
+    {
+      "id": "dest-dubai",
+      "description": "The skyline of Dubai with the Burj Khalifa.",
+      "imageUrl": "https://images.unsplash.com/photo-1550779864-6ccb28702fdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxEdWJhaSUyMHNreWxpbmV8ZW58MHx8fHwxNzY4NjQ3NjkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Dubai skyline"
+    },
+    {
+      "id": "dest-newzealand",
+      "description": "A view of Milford Sound in New Zealand.",
+      "imageUrl": "https://images.unsplash.com/photo-1592634329114-97eb9af0a9ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxNaWxmb3JkJTIwU291bmR8ZW58MHx8fHwxNzY4NjQ5MTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Milford Sound"
+    },
+    {
+      "id": "dest-peru",
+      "description": "The ancient ruins of Machu Picchu in Peru.",
+      "imageUrl": "https://images.unsplash.com/photo-1587595431973-160d0d94add1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxNYWNodSUyMFBpY2NodXxlbnwwfHx8fDE3Njg1NzQzMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Machu Picchu"
+    },
+    {
+      "id": "dest-iceland",
+      "description": "The Northern Lights over a snowy landscape in Iceland.",
+      "imageUrl": "https://images.unsplash.com/photo-1528155124528-06c125d81e89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxOb3J0aGVybiUyMExpZ2h0c3xlbnwwfHx8fDE3Njg2NDkxMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Northern Lights"
+    },
+    {
+      "id": "why-choose-us-illustration",
+      "description": "An abstract illustration representing travel and exploration.",
+      "imageUrl": "https://images.unsplash.com/photo-1754299494605-0c3b078cd3bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0cmF2ZWwlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzY4NjQ5MTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel illustration"
+    },
+    {
+      "id": "testimonial-avatar-1",
+      "description": "Avatar for Alex Johnson.",
+      "imageUrl": "https://images.unsplash.com/photo-1636377985931-898218afd306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg1NzI1MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-avatar-2",
+      "description": "Avatar for Samantha Lee.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2ODU1NDczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-avatar-3",
+      "description": "Avatar for David & Emily Carter.",
+      "imageUrl": "https://images.unsplash.com/photo-1627675382774-efb7caab2370?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb3VwbGUlMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg1MzczMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple portrait"
+    },
+    {
+      "id": "about-timeline-image",
+      "description": "A collage of travel photos.",
+      "imageUrl": "https://images.unsplash.com/photo-1765047123684-a98b6ecd5dae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmF2ZWwlMjBjb2xsYWdlfGVufDB8fHx8MTc2ODYwNDIwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel collage"
+    }
+  ]
 }
